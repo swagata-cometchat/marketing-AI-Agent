@@ -1,0 +1,45 @@
+{
+  "name": "pulling-campaign-backend-tools-agent",
+  "version": "1.0.0",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "mastra dev",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "campaigns",
+    "performance",
+    "analytics",
+    "marketing",
+    "advertising",
+    "metrics",
+    "automation",
+    "mastra",
+    "backend",
+    "tools",
+    "api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "A Campaign Performance Data Agent for pulling campaign metrics, analytics, and performance data using Mastra.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^1.3.24",
+    "@mastra/core": "^0.13.1",
+    "axios": "^1.11.0",
+    "uuid": "^9.0.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.1",
+    "@types/uuid": "^9.0.7",
+    "mastra": "^0.10.20",
+    "typescript": "^5.9.2"
+  }
+}
